@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 
 const USER = process.env.NOTE_USER;
-const SITE = 'https://misanburumu-alt.github.io/sunbloom-hp/';
+const SITE = 'https://sunbloom-inc.github.io/';
 const MAX = 6;
 
 if (!USER) { console.log('NOTE_USER が未設定なので何もしません'); process.exit(0); }
