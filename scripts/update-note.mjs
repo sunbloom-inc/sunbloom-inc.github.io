@@ -41,7 +41,7 @@ ${items.map((x) => `      <a class="col-card reveal" href="${esc(x.link)}" targe
     </div>
     <div class="more reveal"><a class="btn dark" href="https://note.com/${esc(USER)}" target="_blank" rel="noopener">コラムをもっと読む（note）</a></div>
     <script type="application/ld+json">${JSON.stringify({
-      '@context': 'https://schema.org', '@type': 'ItemList', name: 'さんぶるーむ コラム',
+      '@context': 'https://schema.org', '@type': 'ItemList', name: 'サンブルーム コラム',
       itemListElement: items.map((x, n) => ({ '@type': 'ListItem', position: n + 1, item: { '@type': 'BlogPosting', headline: x.title, url: x.link, datePublished: x.date, description: x.desc, ...(x.thumb ? { image: x.thumb } : {}), publisher: { '@id': SITE + '#org' } } })),
     })}</script>` : '    <div class="column-empty reveal">コラムは準備中です。</div>';
 
