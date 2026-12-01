@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://misanburumu-alt.github.io/sunbloom-hp/sitemap.xml
