@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- タブのアイコン。濃紺の角丸の上に Sunbloom のマーク（public/brand/sunbloom-mark.svg と同じ形） -->
+  <defs>
+    <linearGradient id="fv-petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBEBB5"/>
+      <stop offset="0.55" stop-color="#E6BC55"/>
+      <stop offset="1" stop-color="#B07E22"/>
+    </linearGradient>
+    <linearGradient id="fv-ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBEBB5"/>
+      <stop offset="1" stop-color="#D9A93F"/>
+    </linearGradient>
+    <linearGradient id="fv-disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBEBB5"/>
+      <stop offset="0.5" stop-color="#E6BC55"/>
+      <stop offset="1" stop-color="#A87619"/>
+    </linearGradient>
+    <path id="fv-p" d="M200 36 C230 78 230 112 200 140 C170 112 170 78 200 36 Z"/>
+    <path id="fv-r" d="M200 28 L209 132 L191 132 Z"/>
+  </defs>
+  <rect width="400" height="400" rx="88" fill="#0B1430"/>
+  <g transform="translate(200 200) scale(1.06) translate(-200 -200)">
+    <g fill="url(#fv-petal)">
+      <use href="#fv-p" transform="rotate(-15 200 200)"/>
+      <use href="#fv-p" transform="rotate(-45 200 200)"/>
+      <use href="#fv-p" transform="rotate(-75 200 200)"/>
+      <use href="#fv-p" transform="rotate(-105 200 200)"/>
+      <use href="#fv-p" transform="rotate(-135 200 200)"/>
+      <use href="#fv-p" transform="rotate(-165 200 200)"/>
+    </g>
+    <g fill="url(#fv-ray)">
+      <use href="#fv-r" transform="rotate(15 200 200)"/>
+      <use href="#fv-r" transform="rotate(45 200 200)"/>
+      <use href="#fv-r" transform="rotate(75 200 200)"/>
+      <use href="#fv-r" transform="rotate(105 200 200)"/>
+      <use href="#fv-r" transform="rotate(135 200 200)"/>
+      <use href="#fv-r" transform="rotate(165 200 200)"/>
+    </g>
+    <circle cx="200" cy="200" r="60" fill="url(#fv-disc)"/>
+  </g>
+</svg>

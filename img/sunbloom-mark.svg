@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 24 352 352" role="img" aria-label="Sunbloom">
+  <!-- Sunbloom のマーク（ロゴ案05 ハーフ&ハーフ）。左半分がひまわり、右半分が太陽。背景は透明 -->
+  <defs>
+    <linearGradient id="sb-petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBEBB5"/>
+      <stop offset="0.55" stop-color="#E6BC55"/>
+      <stop offset="1" stop-color="#B07E22"/>
+    </linearGradient>
+    <linearGradient id="sb-ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBEBB5"/>
+      <stop offset="1" stop-color="#D9A93F"/>
+    </linearGradient>
+    <linearGradient id="sb-disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBEBB5"/>
+      <stop offset="0.5" stop-color="#E6BC55"/>
+      <stop offset="1" stop-color="#A87619"/>
+    </linearGradient>
+    <path id="sb-p" d="M200 36 C230 78 230 112 200 140 C170 112 170 78 200 36 Z"/>
+    <path id="sb-r" d="M200 28 L209 132 L191 132 Z"/>
+    <path id="sb-s" d="M200 76 L206 132 L194 132 Z"/>
+  </defs>
+  <g fill="url(#sb-petal)">
+    <use href="#sb-p" transform="rotate(-15 200 200)"/>
+    <use href="#sb-p" transform="rotate(-45 200 200)"/>
+    <use href="#sb-p" transform="rotate(-75 200 200)"/>
+    <use href="#sb-p" transform="rotate(-105 200 200)"/>
+    <use href="#sb-p" transform="rotate(-135 200 200)"/>
+    <use href="#sb-p" transform="rotate(-165 200 200)"/>
+  </g>
+  <g fill="url(#sb-ray)">
+    <use href="#sb-r" transform="rotate(15 200 200)"/>
+    <use href="#sb-r" transform="rotate(45 200 200)"/>
+    <use href="#sb-r" transform="rotate(75 200 200)"/>
+    <use href="#sb-r" transform="rotate(105 200 200)"/>
+    <use href="#sb-r" transform="rotate(135 200 200)"/>
+    <use href="#sb-r" transform="rotate(165 200 200)"/>
+    <use href="#sb-s" transform="rotate(30 200 200)"/>
+    <use href="#sb-s" transform="rotate(60 200 200)"/>
+    <use href="#sb-s" transform="rotate(90 200 200)"/>
+    <use href="#sb-s" transform="rotate(120 200 200)"/>
+    <use href="#sb-s" transform="rotate(150 200 200)"/>
+  </g>
+  <circle cx="200" cy="200" r="60" fill="url(#sb-disc)"/>
+  <path d="M200 156 A44 44 0 0 0 200 244" fill="none" stroke="#5A3B0C" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 11.5"/>
+  <path d="M200 156 A44 44 0 0 1 200 244" fill="none" stroke="#5A3B0C" stroke-width="2"/>
+</svg>
