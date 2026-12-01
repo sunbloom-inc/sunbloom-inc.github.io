@@ -1,6 +1,6 @@
 // note の新着記事を読み込み、index.html のコラム欄と sitemap.xml・llms.txt を書きかえる。
 // GitHub Actions から1時間ごとに動く（.github/workflows/note.yml）。
-// note の ID はリポジトリの変数 NOTE_USER に入れる（例: https://note.com/sunbloom なら sunbloom）。
+// note の ID は .github/workflows/note.yml の既定値（fair_bison2626）。リポジトリの変数 NOTE_USER を設定すればそちらが優先される。
 import fs from 'node:fs';
 
 const USER = process.env.NOTE_USER;

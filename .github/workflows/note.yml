@@ -1,0 +1,44 @@
+# note の新着記事を1時間ごとに読み込み、ホームページの「コラム」欄を更新する。
+# note の ID を変えるときは、リポジトリの変数 NOTE_USER を設定するか、下の既定値を書きかえる。
+name: note のコラムを更新
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update-note.mjs'
+      - '.github/workflows/note.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: note-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: note の記事を読み込む
+        env:
+          NOTE_USER: ${{ vars.NOTE_USER || 'fair_bison2626' }}
+        run: node scripts/update-note.mjs
+      - name: 変更があれば保存する
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.html llms.txt sitemap.xml
+            git commit -m "コラムを更新（note の新着記事）"
+            git push
+          else
+            echo "変更なし"
+          fi
