@@ -1,5 +1,5 @@
 # note の新着記事を1時間ごとに読み込み、ホームページの「コラム」欄を更新する。
-# さんぶるーむの note ができたら、下の NOTE_USER の '' の中に note の ID を入れる（空のあいだは何もしない）。
+# note の ID を変えるときは、下の NOTE_USER の '' の中を書きかえる。
 name: note のコラムを更新
 
 on:
@@ -29,7 +29,7 @@ jobs:
           node-version: 20
       - name: note の記事を読み込む
         env:
-          NOTE_USER: ${{ vars.NOTE_USER || '' }}
+          NOTE_USER: ${{ vars.NOTE_USER || 'fair_bison2626' }}
         run: node scripts/update-note.mjs
       - name: 変更があれば保存する
         run: |

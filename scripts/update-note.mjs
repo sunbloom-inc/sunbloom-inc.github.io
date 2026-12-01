@@ -1,6 +1,6 @@
 // note の新着記事を読み込み、index.html のコラム欄と sitemap.xml・llms.txt を書きかえる。
 // GitHub Actions から1時間ごとに動く（.github/workflows/note.yml）。
-// note の ID は .github/workflows/note.yml の NOTE_USER に入れる（空のあいだは何もしない）。
+// note の ID は .github/workflows/note.yml の NOTE_USER に入れる（今は fair_bison2626）。
 import fs from 'node:fs';
 
 const USER = process.env.NOTE_USER;
