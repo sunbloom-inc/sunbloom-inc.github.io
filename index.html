@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>株式会社さんぶるーむ｜エグゼクティブサーチ</title>
-<meta name="description" content="株式会社さんぶるーむは、経営幹部・役員・専門職の採用を支えるエグゼクティブサーチの会社です。">
+<title>株式会社さんぶるーむ｜HRの視点で経営課題を解くコンサルティング</title>
+<meta name="description" content="株式会社さんぶるーむは、営業支援・採用代行・採用支援・ATS開発・HRTechを通じて、HRの視点から経営の課題を解決するプロフェッショナル集団です。">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,9 +23,9 @@
   .en{font-family:"Cormorant Garamond",serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:.95rem;font-weight:600}
   h1,h2,h3{font-family:"Noto Serif JP",serif;font-weight:600;line-height:1.5}
   h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.4rem 0 1.6rem}
+  .sub{color:var(--muted);max-width:680px;margin:-.6rem 0 2.4rem}
   section{padding:120px 0}
 
-  /* header */
   header{position:fixed;inset:0 0 auto 0;z-index:10;transition:background .3s,box-shadow .3s}
   header.solid{background:rgba(14,26,43,.96);box-shadow:0 1px 0 rgba(255,255,255,.06)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
@@ -33,65 +33,77 @@
   .brand img{width:34px;height:34px}
   .brand b{font-family:"Cormorant Garamond",serif;font-size:1.45rem;letter-spacing:.12em;font-weight:600}
   .brand small{display:block;font-size:.62rem;letter-spacing:.2em;color:rgba(255,255,255,.6);margin-top:-6px}
-  nav ul{display:flex;gap:34px;list-style:none;font-size:.86rem;color:rgba(255,255,255,.85)}
+  nav ul{display:flex;gap:30px;list-style:none;font-size:.86rem;color:rgba(255,255,255,.85)}
   nav a:hover{color:var(--gold-soft)}
   .btn{display:inline-block;border:1px solid var(--gold);color:var(--gold-soft);padding:12px 30px;font-size:.88rem;letter-spacing:.12em;transition:.25s}
   .btn:hover{background:var(--gold);color:var(--navy)}
   .btn.fill{background:var(--gold);color:var(--navy);font-weight:500}
   .btn.fill:hover{background:var(--gold-soft)}
+  .btn.dark{border-color:var(--navy);color:var(--navy)}
+  .btn.dark:hover{background:var(--navy);color:#fff}
   .menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
 
-  /* hero */
   .hero{min-height:100vh;background:radial-gradient(ellipse at 70% 120%,#2A3B55 0%,var(--navy) 60%);color:#fff;display:flex;align-items:center;position:relative;overflow:hidden;padding:0}
   .hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:40px;width:100%}
   .hero h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:400;letter-spacing:.08em;margin:18px 0 28px}
   .hero h1 em{font-style:normal;color:var(--gold-soft)}
-  .hero p{color:rgba(255,255,255,.78);max-width:520px;margin-bottom:44px}
-  .hero .logo-big{opacity:.95;filter:drop-shadow(0 20px 60px rgba(217,169,63,.25))}
+  .hero p{color:rgba(255,255,255,.78);max-width:540px;margin-bottom:44px}
+  .hero .logo-big{filter:drop-shadow(0 20px 60px rgba(217,169,63,.25))}
+  .hero .btns{display:flex;gap:16px;flex-wrap:wrap}
   .scroll{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);font-size:.7rem;letter-spacing:.3em;color:rgba(255,255,255,.5)}
 
-  /* about */
   .about .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:80px}
   .about p+p{margin-top:1.2em}
   .lead{font-family:"Noto Serif JP",serif;font-size:1.25rem;line-height:2}
 
-  /* services */
-  .services{background:var(--paper)}
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
-  .card{background:#fff;padding:44px 36px;border-top:2px solid var(--gold);transition:transform .3s,box-shadow .3s}
+  .issues{background:var(--paper)}
+  .issue-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .issue{background:#fff;padding:26px 28px;border-left:3px solid var(--gold);font-size:.95rem}
+  .issue b{display:block;font-family:"Noto Serif JP",serif;font-weight:600;margin-bottom:4px}
+  .issue span{color:var(--muted);font-size:.85rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{background:#fff;padding:44px 36px;border:1px solid var(--line);border-top:2px solid var(--gold);transition:transform .3s,box-shadow .3s}
   .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(14,26,43,.08)}
   .card .num{font-family:"Cormorant Garamond",serif;font-size:2.4rem;color:var(--gold);line-height:1}
-  .card h3{font-size:1.2rem;margin:14px 0 14px}
+  .card .tag{font-family:"Cormorant Garamond",serif;letter-spacing:.14em;font-size:.8rem;color:var(--muted);text-transform:uppercase;margin-top:12px}
+  .card h3{font-size:1.2rem;margin:2px 0 14px}
   .card p{font-size:.9rem;color:var(--muted)}
+  .card ul{list-style:none;margin-top:16px;font-size:.85rem}
+  .card li{padding:6px 0;border-top:1px dashed var(--line)}
+  .card li::before{content:"— ";color:var(--gold)}
+  .card.cta{background:var(--navy);color:#fff;border-color:var(--navy);display:flex;flex-direction:column;justify-content:center}
+  .card.cta p{color:rgba(255,255,255,.75);margin-bottom:26px}
 
-  /* strengths */
-  .strengths{background:var(--navy);color:#fff}
-  .strengths h2{color:#fff}
-  .str-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.1);margin-top:20px}
-  .str{background:var(--navy);padding:44px 40px}
-  .str h3{font-size:1.15rem;margin-bottom:12px;display:flex;gap:14px;align-items:baseline}
+  .product{background:var(--navy);color:#fff}
+  .product h2{color:#fff}
+  .product .sub{color:rgba(255,255,255,.72)}
+  .product-top{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:center;margin-bottom:56px}
+  .product-top img{max-width:300px;margin-left:auto}
+  .feat{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1)}
+  .feat div{background:var(--navy);padding:30px 26px}
+  .feat h3{font-size:1rem;margin-bottom:8px;color:var(--gold-soft)}
+  .feat p{color:rgba(255,255,255,.7);font-size:.85rem;line-height:1.8}
+  .product .more{margin-top:48px;text-align:center}
+
+  .str-list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 70px}
+  .str{padding:34px 0;border-bottom:1px solid var(--line)}
+  .str h3{font-size:1.15rem;margin-bottom:10px;display:flex;gap:14px;align-items:baseline}
   .str h3 span{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:1.1rem}
-  .str p{color:rgba(255,255,255,.72);font-size:.92rem}
+  .str p{color:var(--muted);font-size:.92rem}
 
-  /* positions */
-  .tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
-  .tags span{border:1px solid var(--line);padding:10px 22px;font-size:.9rem;background:#fff}
-
-  /* flow */
   .flow{background:var(--paper)}
-  .steps{list-style:none;counter-reset:s;margin-top:20px;border-left:1px solid var(--gold);padding-left:0}
-  .steps li{counter-increment:s;position:relative;padding:0 0 40px 56px}
+  .steps{list-style:none;counter-reset:s;margin-top:20px;border-left:1px solid var(--gold);margin-left:22px}
+  .steps li{counter-increment:s;position:relative;padding:0 0 40px 50px}
   .steps li:last-child{padding-bottom:0}
   .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:-22px;top:-4px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--gold-soft);font-family:"Cormorant Garamond",serif;font-size:1.1rem;display:grid;place-items:center}
   .steps h3{font-size:1.1rem;margin-bottom:6px}
   .steps p{color:var(--muted);font-size:.92rem}
 
-  /* company */
   table{width:100%;border-collapse:collapse;margin-top:20px}
   th,td{text-align:left;padding:22px 8px;border-bottom:1px solid var(--line);font-size:.95rem;vertical-align:top}
   th{width:28%;font-weight:500;color:var(--muted)}
 
-  /* contact */
   .contact{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;text-align:center}
   .contact h2{color:#fff}
   .contact p{color:rgba(255,255,255,.75);max-width:560px;margin:0 auto 40px}
@@ -102,6 +114,10 @@
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
   .reveal.on{opacity:1;transform:none}
 
+  @media (max-width:960px){
+    .feat{grid-template-columns:repeat(2,1fr)}
+    .issue-grid,.cards{grid-template-columns:repeat(2,1fr)}
+  }
   @media (max-width:860px){
     section{padding:84px 0}
     nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:10px 28px 24px}
@@ -110,28 +126,32 @@
     .menu-toggle{display:block}
     .nav .btn{display:none}
     .hero .wrap{grid-template-columns:1fr;padding-top:110px;padding-bottom:90px}
-    .hero .logo-big{max-width:260px;margin:0 auto;order:-1}
-    .about .wrap,.cards,.str-list{grid-template-columns:1fr;gap:28px}
-    .str-list{gap:1px}
+    .hero .logo-big{max-width:240px;margin:0 auto;order:-1}
+    .about .wrap,.product-top,.str-list{grid-template-columns:1fr;gap:28px}
+    .str-list{gap:0}
+    .product-top img{margin:0 auto;max-width:220px}
     th{width:34%}
+  }
+  @media (max-width:600px){
+    .issue-grid,.cards,.feat{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body>
 
-<header id="top">
+<header>
   <div class="wrap nav">
     <a class="brand" href="#">
       <img src="img/sunbloom-mark.svg" alt="">
-      <span><b>SUNBLOOM</b><small>EXECUTIVE SEARCH</small></span>
+      <span><b>SUNBLOOM</b><small>HR CONSULTING</small></span>
     </a>
     <button class="menu-toggle" aria-label="メニュー" onclick="document.querySelector('nav ul').classList.toggle('open')">≡</button>
     <nav>
       <ul>
         <li><a href="#about">私たちについて</a></li>
         <li><a href="#services">サービス</a></li>
+        <li><a href="#product">製品紹介</a></li>
         <li><a href="#strengths">強み</a></li>
-        <li><a href="#flow">ご依頼の流れ</a></li>
         <li><a href="#company">会社概要</a></li>
       </ul>
     </nav>
@@ -142,10 +162,13 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="en">Executive Search Firm</div>
-      <h1>会社の未来を<br>ひらく人と、<em>出会う。</em></h1>
-      <p>株式会社さんぶるーむは、経営幹部・役員・専門職の採用を支えるエグゼクティブサーチの会社です。転職市場に出てこない方まで、一人ひとりに会いにいきます。</p>
-      <a class="btn fill" href="#contact">採用のご相談はこちら</a>
+      <div class="en">HR Consulting &amp; Technology</div>
+      <h1>経営の課題を、<br><em>「人」</em>の視点で解く。</h1>
+      <p>株式会社さんぶるーむは、営業支援・採用代行・採用支援・ATS開発・HRTechを通じて、経営の課題をHRの視点から解決するプロフェッショナル集団です。戦略を描くだけでなく、現場に入り、仕組みをつくり、成果が出るまで伴走します。</p>
+      <div class="btns">
+        <a class="btn fill" href="#contact">ご相談はこちら</a>
+        <a class="btn" href="#services">サービスを見る</a>
+      </div>
     </div>
     <img class="logo-big" src="img/sunbloom-rising.svg" alt="さんぶるーむのロゴ">
   </div>
@@ -156,12 +179,27 @@
   <div class="wrap reveal">
     <div>
       <div class="en">About us</div>
-      <h2>ひまわりのように、<br>光のほうへ。</h2>
+      <h2>人が育てば、<br>会社は咲く。</h2>
     </div>
     <div>
-      <p class="lead">事業を大きくする場面、立て直す場面。その鍵を握るのは、いつも「人」です。</p>
-      <p>私たちは、求人広告では出会えない経営人材を、こちらから探しにいく「サーチ型」の人材紹介を行っています。会社の目指す姿や課題を深くうかがい、それにこたえられる方を市場全体から探し出し、ていねいにおつなぎします。</p>
+      <p class="lead">売上が伸びない。人が採れない。採っても定着しない。その多くは、根っこで「人」の課題につながっています。</p>
+      <p>私たちは、人事・採用・営業・システム開発のプロフェッショナルが集まったチームです。経営の課題をHRの視点からときほぐし、「誰が・どう動けば成果が出るか」を設計します。そのうえで、採用や営業の実務、システムづくりまで自分たちの手で引き受けます。</p>
       <p>社名の「さんぶるーむ（Sunbloom）」には、太陽に向かって咲くひまわりのように、人と会社がともに伸びていく姿への願いをこめています。</p>
+    </div>
+  </div>
+</section>
+
+<section class="issues">
+  <div class="wrap">
+    <div class="en">Issues</div>
+    <h2>こんなお悩みはありませんか</h2>
+    <div class="issue-grid">
+      <div class="issue reveal"><b>営業の人手が足りない</b><span>新しいお客さまを開拓する余力がない</span></div>
+      <div class="issue reveal"><b>求人を出しても人が来ない</b><span>応募が少ない、欲しい人に届かない</span></div>
+      <div class="issue reveal"><b>採用の手間で本業が回らない</b><span>日程調整や連絡に追われている</span></div>
+      <div class="issue reveal"><b>候補者の情報がバラバラ</b><span>表計算やメールに散らばり、管理しきれない</span></div>
+      <div class="issue reveal"><b>経営幹部・専門人材がいない</b><span>事業を任せられる人が見つからない</span></div>
+      <div class="issue reveal"><b>HRTechを入れても使いこなせない</b><span>ツールが現場に根づかない</span></div>
     </div>
   </div>
 </section>
@@ -170,22 +208,75 @@
   <div class="wrap">
     <div class="en">Services</div>
     <h2>サービス</h2>
+    <p class="sub">課題の整理から実務の代行、仕組みづくりまで。必要なところだけを組み合わせてご依頼いただけます。</p>
     <div class="cards">
       <div class="card reveal">
         <div class="num">01</div>
-        <h3>エグゼクティブサーチ</h3>
-        <p>社長・役員・事業部長など、会社の中心を担う方を探します。今は転職を考えていない方にも、私たちから直接お声がけします。</p>
+        <div class="tag">Sales Support</div>
+        <h3>営業支援</h3>
+        <p>営業の戦略づくりから、新しいお客さまの開拓、商談の仕組みづくりまで。成果につながる営業の体制を一緒につくります。</p>
+        <ul><li>営業戦略・ターゲットの整理</li><li>新規開拓・アポイント獲得の代行</li><li>営業の流れと管理の仕組みづくり</li></ul>
       </div>
       <div class="card reveal">
         <div class="num">02</div>
-        <h3>幹部候補・専門職の紹介</h3>
-        <p>部長・課長クラスや、財務・法務・技術などの専門職。社内で育てるのが難しい力を、外から迎える後押しをします。</p>
+        <div class="tag">RPO</div>
+        <h3>採用代行</h3>
+        <p>求人の作成、スカウト、応募者への連絡、面接の日程調整など、手間のかかる採用の実務をまとめて引き受けます。</p>
+        <ul><li>求人票・スカウト文の作成</li><li>応募者対応・日程調整</li><li>採用の進み具合の報告</li></ul>
       </div>
       <div class="card reveal">
         <div class="num">03</div>
-        <h3>採用のご相談</h3>
-        <p>「どんな人が必要か、まだはっきりしない」という段階からご一緒します。役割の整理や、求める人物像づくりからお手伝いします。</p>
+        <div class="tag">Recruiting Consulting</div>
+        <h3>採用支援</h3>
+        <p>どんな人が必要かの整理から、採用の戦略、経営幹部・専門人材のサーチまで。採用の力そのものを高めます。</p>
+        <ul><li>求める人物像・採用計画の設計</li><li>経営幹部・専門人材のサーチ</li><li>面接・見きわめ方の改善</li></ul>
       </div>
+      <div class="card reveal">
+        <div class="num">04</div>
+        <div class="tag">ATS Development</div>
+        <h3>ATS開発</h3>
+        <p>応募者・候補者を管理する仕組み（ATS）を、御社のやり方に合わせて開発します。自社製品「Sunbloom」をもとにした導入も可能です。</p>
+        <ul><li>御社の流れに合わせた設計・開発</li><li>今の表計算やツールからの移行</li><li>導入後の運用サポート</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="num">05</div>
+        <div class="tag">HR Tech</div>
+        <h3>HRTech導入・活用</h3>
+        <p>AIや自動化を使い、人事・採用の業務を効率よくします。ツール選びから現場に根づくまでを支えます。</p>
+        <ul><li>ツールの選定・導入</li><li>AIによる書類作成・業務の自動化</li><li>データをもとにした改善</li></ul>
+      </div>
+      <div class="card cta reveal">
+        <div class="en">Consultation</div>
+        <h3>どこから手をつけるか、<br>一緒に考えます</h3>
+        <p>課題がはっきりしない段階でも大丈夫です。まずは現状をお聞かせください。</p>
+        <a class="btn fill" href="#contact">ご相談はこちら</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="product" id="product">
+  <div class="wrap">
+    <div class="product-top reveal">
+      <div>
+        <div class="en">Product</div>
+        <h2>人材紹介・採用のための<br>候補者管理システム「Sunbloom」</h2>
+        <p class="sub">候補者・企業・求人・選考をひとつにまとめ、AIがスカウト文の作成や候補者情報の読み取りを手伝います。私たち自身の現場で使い、磨いてきた仕組みです。</p>
+      </div>
+      <img src="img/sunbloom-mark.svg" alt="Sunbloom のマーク">
+    </div>
+    <div class="feat reveal">
+      <div><h3>人材データベース</h3><p>履歴書や面談メモから、AIが項目を自動で埋めます。重複の統合や書き出しも簡単です。</p></div>
+      <div><h3>タレントプール</h3><p>過去の候補者を、連絡の新しさや希望の時期から点数にし、声をかけ直す相手を見つけます。</p></div>
+      <div><h3>AIマッチング</h3><p>候補者と求人の相性をAIが判定し、推薦のリストにまとめます。</p></div>
+      <div><h3>AIスカウト</h3><p>媒体ごとのスカウト文をAIが作成。送った記録と反応も確認できます。</p></div>
+      <div><h3>企業・求人の管理</h3><p>企業と求人をまとめて管理し、求人票をPDFで書き出せます。</p></div>
+      <div><h3>選考・面談の管理</h3><p>推薦から入社までの選考の進み具合を、一覧でひと目で確認できます。</p></div>
+      <div><h3>レポート</h3><p>選考の歩留まり、目標の達成度、売上の見込みを自動で集計します。</p></div>
+      <div><h3>タスク管理</h3><p>お礼や次の連絡の期限を知らせ、やり忘れを防ぎます。</p></div>
+    </div>
+    <div class="more reveal">
+      <a class="btn fill" href="#contact">資料請求・デモのご依頼</a>
     </div>
   </div>
 </section>
@@ -196,33 +287,21 @@
     <h2>さんぶるーむが選ばれる理由</h2>
     <div class="str-list">
       <div class="str reveal">
-        <h3><span>01</span>市場に出てこない方まで探す</h3>
-        <p>求人に応募してくる方を待つのではなく、条件に合う方を幅広く調べ、私たちから会いにいきます。</p>
+        <h3><span>01</span>経営の目線から始める</h3>
+        <p>「人を採る」「営業を増やす」の前に、事業の目標と組織の課題を整理します。打つ手がぶれず、投資のむだを防げます。</p>
       </div>
       <div class="str reveal">
-        <h3><span>02</span>経営の目線で話をうかがう</h3>
-        <p>職務の条件だけでなく、事業の方向や組織の課題までお聞きし、本当に力を発揮できる方を考えます。</p>
+        <h3><span>02</span>各分野のプロフェッショナル</h3>
+        <p>人事・採用・営業・システム開発の経験者がチームを組みます。窓口はひとつのまま、幅広い課題に対応します。</p>
       </div>
       <div class="str reveal">
-        <h3><span>03</span>AIと人の目の両方で選ぶ</h3>
-        <p>自社で開発した人材管理の仕組みで、多くの情報から候補を広く拾い出します。最後の見きわめは、担当者が一人ひとりと会って行います。</p>
+        <h3><span>03</span>実務まで引き受ける</h3>
+        <p>提案だけで終わらせません。スカウトや日程調整、営業の代行など、手を動かす部分まで私たちが担います。</p>
       </div>
       <div class="str reveal">
-        <h3><span>04</span>入社のあとまで見守る</h3>
-        <p>ご入社で終わりにせず、その後の様子もうかがいます。会社と新しい方の両方にとって、よい出会いになることを大切にしています。</p>
+        <h3><span>04</span>自社で仕組みをつくれる</h3>
+        <p>候補者管理システム「Sunbloom」を自社で開発しています。業務に合わせた仕組みづくりやAIの活用まで、一社で完結します。</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="positions">
-  <div class="wrap reveal">
-    <div class="en">Positions</div>
-    <h2>おもな対象のポジション</h2>
-    <div class="tags">
-      <span>代表取締役・社長</span><span>取締役・執行役員</span><span>CFO・財務責任者</span>
-      <span>CTO・技術責任者</span><span>事業部長</span><span>営業責任者</span>
-      <span>人事責任者</span><span>経営企画</span><span>子会社・拠点の責任者</span>
     </div>
   </div>
 </section>
@@ -232,11 +311,11 @@
     <div class="en">Process</div>
     <h2>ご依頼の流れ</h2>
     <ol class="steps">
-      <li><h3>ご相談</h3><p>まずはお気軽にご連絡ください。採用のお悩みや背景をうかがいます。</p></li>
-      <li><h3>人物像の整理</h3><p>役割・求める経験・人柄などを一緒に整理し、探す方針を決めます。</p></li>
-      <li><h3>サーチ・お声がけ</h3><p>市場を広く調べ、候補となる方に私たちから直接お声がけします。</p></li>
-      <li><h3>ご紹介・面談</h3><p>見きわめた方をご紹介し、面談の日程調整や条件のすり合わせを行います。</p></li>
-      <li><h3>ご入社・その後</h3><p>ご入社までを支え、その後も会社と新しい方の両方を見守ります。</p></li>
+      <li><h3>ご相談</h3><p>まずはお気軽にご連絡ください。事業の状況やお悩みをうかがいます。</p></li>
+      <li><h3>課題の整理・ご提案</h3><p>経営とHRの両方の視点から課題を整理し、取り組みの内容と進め方をご提案します。</p></li>
+      <li><h3>ご契約・体制づくり</h3><p>必要なサービスを組み合わせ、担当のチームを決めて進め方をそろえます。</p></li>
+      <li><h3>実行・伴走</h3><p>採用や営業の実務、システムの導入を進めながら、定期的に成果を報告します。</p></li>
+      <li><h3>振り返り・改善</h3><p>数字をもとに振り返り、次の打ち手を一緒に考えます。</p></li>
     </ol>
   </div>
 </section>
@@ -247,7 +326,7 @@
     <h2>会社概要</h2>
     <table>
       <tr><th>会社名</th><td>株式会社さんぶるーむ（Sunbloom Inc.）</td></tr>
-      <tr><th>事業内容</th><td>エグゼクティブサーチ（経営人材の紹介）<br>採用に関するご相談<br>人材紹介会社向け人材管理の仕組み「Sunbloom」の提供</td></tr>
+      <tr><th>事業内容</th><td>営業支援<br>採用代行（RPO）<br>採用支援・人材紹介<br>ATSの開発・提供（候補者管理システム「Sunbloom」）<br>HRTechの導入・活用支援</td></tr>
       <tr><th>代表者</th><td>［代表者名を入れます］</td></tr>
       <tr><th>所在地</th><td>［所在地を入れます］</td></tr>
       <tr><th>有料職業紹介事業許可番号</th><td>［許可番号を入れます］</td></tr>
@@ -259,7 +338,7 @@
   <div class="wrap reveal">
     <div class="en">Contact</div>
     <h2>まずは、お話をお聞かせください</h2>
-    <p>採用がまだ先のことでも、構いません。<br>経営人材の採用について、どんなことでもご相談ください。</p>
+    <p>営業、採用、人事の仕組みづくり。<br>経営と「人」にかかわることなら、どんなことでもご相談ください。</p>
     <a class="btn fill" href="#contact">［お問い合わせ先を入れます］</a>
   </div>
 </section>
