@@ -166,7 +166,7 @@
   @keyframes drop{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
   /* marquee */
-  .marquee{background:linear-gradient(90deg,#1B1440,#3A1F5C 50%,#1B1440);border-top:1px solid rgba(255,227,160,.5);overflow:hidden;padding:22px 0;white-space:nowrap}
+  .marquee{background:linear-gradient(90deg,#0B1236,#1C2748 50%,#0B1236);border-top:1px solid rgba(217,188,124,.5);overflow:hidden;padding:22px 0;white-space:nowrap}
   .marquee div{display:inline-block;animation:marq 40s linear infinite;font-family:"Cormorant Garamond",serif;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:.14em;color:transparent;-webkit-text-stroke:1px rgba(230,188,85,.55)}
   .marquee span{margin:0 28px}
   .marquee i{font-style:normal;color:var(--gold);-webkit-text-stroke:0;font-size:.7em;vertical-align:middle}
@@ -231,6 +231,19 @@
   .feat p{color:rgba(255,255,255,.7);font-size:.85rem;line-height:1.8}
   .product .more{margin-top:48px;text-align:center}
   .card .price{font-family:"Noto Serif JP",serif;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+  .extra{margin-top:64px;padding:44px 40px;background:#fff;border:1px solid var(--line);position:relative}
+  .extra::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--gold),transparent 70%)}
+  .extra-head{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;margin-bottom:26px}
+  .extra-head .en{margin:0}
+  .extra-head h3{font-size:1.2rem;margin:0}
+  .extra-price{margin-left:auto;font-family:"Noto Serif JP",serif;font-size:.82rem;color:var(--muted)}
+  .extra-price b{font-family:"Noto Serif JP",serif;font-size:1.45rem;letter-spacing:.02em;color:var(--navy);font-weight:600;margin:0 2px 0 4px}
+  .extra-list{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .extra-list li{padding:4px 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+  .extra-list li:first-child{border-left:0;padding-left:0}
+  .extra-list .ex-en{font-family:"Cormorant Garamond",serif;letter-spacing:.14em;font-size:.74rem;color:var(--gold);text-transform:uppercase}
+  .extra-list b{font-size:.98rem;color:var(--navy);font-weight:600}
+  .extra-list .ex-d{font-size:.8rem;color:var(--muted);line-height:1.7}
   .card .price b{font-family:"Noto Serif JP",serif;font-size:1.45rem;letter-spacing:.02em;color:var(--navy);font-weight:600;margin-right:2px}
   .p-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
   .p-box{border:1px solid rgba(255,214,150,.28);background:rgba(8,14,60,.55);backdrop-filter:blur(4px);padding:30px 28px}
@@ -350,6 +363,7 @@
     .feat{grid-template-columns:repeat(2,1fr)}
     .p-row{grid-template-columns:1fr}
     .issue-grid,.cards,.column-grid{grid-template-columns:repeat(2,1fr)}
+    .extra-list{grid-template-columns:repeat(2,1fr);gap:22px 0}.extra-list li{border-left:0;padding-left:0}.extra-price{margin-left:0;width:100%}
   }
   @media (max-width:860px){
     section{padding:90px 0}
@@ -373,6 +387,7 @@
   @media (max-width:600px){
     .issue-grid,.cards,.feat,.column-grid,.form .row{grid-template-columns:1fr}
     .form{padding:28px 20px}
+    .extra{padding:32px 22px}.extra-list{grid-template-columns:1fr}
   }
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important}
@@ -438,8 +453,8 @@
 </section>
 
 <div class="marquee" aria-hidden="true"><div>
-  <span>SALES SUPPORT</span><i>✦</i><span>RPO</span><i>✦</i><span>RECRUITING</span><i>✦</i><span>ATS DEVELOPMENT</span><i>✦</i><span>HR TECH</span><i>✦</i>
-  <span>SALES SUPPORT</span><i>✦</i><span>RPO</span><i>✦</i><span>RECRUITING</span><i>✦</i><span>ATS DEVELOPMENT</span><i>✦</i><span>HR TECH</span><i>✦</i>
+  <span>SALES SUPPORT</span><i>✦</i><span>RPO</span><i>✦</i><span>RECRUITING</span><i>✦</i><span>ATS DEVELOPMENT</span><i>✦</i><span>HR TECH</span><i>✦</i><span>CREATIVE</span><i>✦</i>
+  <span>SALES SUPPORT</span><i>✦</i><span>RPO</span><i>✦</i><span>RECRUITING</span><i>✦</i><span>ATS DEVELOPMENT</span><i>✦</i><span>HR TECH</span><i>✦</i><span>CREATIVE</span><i>✦</i>
 </div></div>
 
 <section class="about" id="about">
@@ -517,6 +532,16 @@
         <p>課題がはっきりしない段階でも大丈夫です。まずは現状をお聞かせください。</p>
         <a class="btn fill" href="#contact">ご相談はこちら</a>
       </div>
+    </div>
+    <div class="extra reveal">
+      <div class="extra-head"><div class="en">Creative &amp; Development</div><h3>制作・開発も承ります</h3><p class="extra-price">いずれも <b>1万円</b>から（税別）</p></div>
+      <ul class="extra-list">
+        <li><span class="ex-en">Website</span><b>HP作成</b><span class="ex-d">会社や採用のホームページを、見やすく作ります。</span></li>
+        <li><span class="ex-en">Sales Deck</span><b>営業資料作成</b><span class="ex-d">伝わる構成とデザインで、営業資料や会社紹介資料を作ります。</span></li>
+        <li><span class="ex-en">Branding</span><b>ロゴ・名刺デザイン</b><span class="ex-d">会社の想いを形にしたロゴと、名刺をデザインします。</span></li>
+        <li><span class="ex-en">Writing</span><b>note作成代行</b><span class="ex-d">会社や採用のnote記事を、取材から作成まで代わりに行います。</span></li>
+        <li><span class="ex-en">Development</span><b>受託開発</b><span class="ex-d">小さな業務ツールや仕組みを、ご要望に合わせて作ります。</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -643,7 +668,7 @@
       <details class="reveal"><summary>一部の業務だけを依頼できますか。</summary><div class="ans">できます。スカウト文の作成だけ、日程調整だけ、といった一部の業務からご依頼いただけます。5つのサービスは必要なものだけを組み合わせられます。</div></details>
       <details class="reveal"><summary>採用代行（RPO）と人材紹介の違いは何ですか。</summary><div class="ans">採用代行は、御社の採用活動の実務を私たちが代わりに行うサービスです。人材紹介は、私たちが候補者を探してご紹介し、採用が決まったときに費用が発生するサービスです。</div></details>
       <details class="reveal"><summary>候補者管理システム「Sunbloom」だけを導入できますか。</summary><div class="ans">できます。人材紹介会社や採用担当の方向けに、導入から運用までをサポートします。御社のやり方に合わせた改修のご相談も承ります。</div></details>
-      <details class="reveal"><summary>料金はどのくらいですか。</summary><div class="ans">営業支援（LinkedIn新規開拓代行）と採用代行（スカウト送付代行）は月10万円から、候補者管理システム「Sunbloom」は月3万円（初期費用10万円）からです（いずれも税別）。最低契約期間やくわしい内容は、お問い合わせのときにご案内します。</div></details>
+      <details class="reveal"><summary>料金はどのくらいですか。</summary><div class="ans">営業支援（LinkedIn新規開拓代行）と採用代行（スカウト送付代行）は月10万円から、候補者管理システム「Sunbloom」は月3万円（初期費用10万円）から、HP作成・営業資料作成・ロゴや名刺のデザイン・note作成代行・受託開発は1万円からです（いずれも税別）。最低契約期間やくわしい内容は、お問い合わせのときにご案内します。</div></details>
       <details class="reveal"><summary>対応している地域はどこですか。</summary><div class="ans">オンラインでの打ち合わせを中心に、全国の企業さまからのご相談をお受けしています。</div></details>
     </div>
   </div>
